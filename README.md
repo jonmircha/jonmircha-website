@@ -1,6 +1,6 @@
-**Hola, soy tu amigo y docente digital...**
-
 # Historial de jonmircha.com
+
+**Hola, soy tu amigo y docente digital... Jonathan MirCha**
 
 Aquí guardo todas las versiones de mi sitio web, desde la primera, de 2015. Cada una tiene su tag, y `main` trae siempre la última que retiré.
 
@@ -8,17 +8,17 @@ La versión vigente, la v11, está en línea en [jonmircha.com](https://jonmirch
 
 ## Versiones
 
-| Versión | Con qué la construí |
-| --- | --- |
-| [v1.0.0](https://github.com/jonmircha/jonmircha-website/tree/v1.0.0) | Node.js, Express y Jade |
-| [v2.0.0](https://github.com/jonmircha/jonmircha-website/tree/v2.0.0) | Node.js, Express y Jade, con Atomic Design |
-| [v3.0.0](https://github.com/jonmircha/jonmircha-website/tree/v3.0.0) | Jade, compilado con Gulp |
-| [v4.0.0](https://github.com/jonmircha/jonmircha-website/tree/v4.0.0) | PHP y Sass, con Gulp, Babel y Browserify |
-| [v5.0.0](https://github.com/jonmircha/jonmircha-website/tree/v5.0.0) | PHP, con Gulp y Babel |
-| [v6.0.0](https://github.com/jonmircha/jonmircha-website/tree/v6.0.0) | PHP, sin paso de build |
-| [v7.0.0](https://github.com/jonmircha/jonmircha-website/tree/v7.0.0) | Next.js, como PWA |
-| [v8.0.0](https://github.com/jonmircha/jonmircha-website/tree/v8.0.0) | HTML con Sergey |
-| [v9.0.0](https://github.com/jonmircha/jonmircha-website/tree/v9.0.0) | HTML con Sergey |
+| Versión                                                                | Con qué la construí                                   |
+| ---------------------------------------------------------------------- | ----------------------------------------------------- |
+| [v1.0.0](https://github.com/jonmircha/jonmircha-website/tree/v1.0.0)   | Node.js, Express y Jade                               |
+| [v2.0.0](https://github.com/jonmircha/jonmircha-website/tree/v2.0.0)   | Node.js, Express y Jade, con Atomic Design            |
+| [v3.0.0](https://github.com/jonmircha/jonmircha-website/tree/v3.0.0)   | Jade, compilado con Gulp                              |
+| [v4.0.0](https://github.com/jonmircha/jonmircha-website/tree/v4.0.0)   | PHP y Sass, con Gulp, Babel y Browserify              |
+| [v5.0.0](https://github.com/jonmircha/jonmircha-website/tree/v5.0.0)   | PHP, con Gulp y Babel                                 |
+| [v6.0.0](https://github.com/jonmircha/jonmircha-website/tree/v6.0.0)   | PHP, sin paso de build                                |
+| [v7.0.0](https://github.com/jonmircha/jonmircha-website/tree/v7.0.0)   | Next.js, como PWA                                     |
+| [v8.0.0](https://github.com/jonmircha/jonmircha-website/tree/v8.0.0)   | HTML con Sergey                                       |
+| [v9.0.0](https://github.com/jonmircha/jonmircha-website/tree/v9.0.0)   | HTML con Sergey                                       |
 | [v10.0.0](https://github.com/jonmircha/jonmircha-website/tree/v10.0.0) | Eleventy, con PHP para los cobros con Stripe y PayPal |
 
 ## Cómo ver una versión
