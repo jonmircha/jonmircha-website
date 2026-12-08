@@ -1,3 +1,9 @@
-node_modules/
-public/
 .DS_Store
+node_modules/
+# La salida de Eleventy: se genera con npm run deploy
+_site/
+# Las dependencias de Composer: se instalan con composer install
+_api/vendor/
+# Credenciales (Stripe y correo) y datos de usuarios: nunca al repo
+_api/secrets.php
+academia/data/*.txt

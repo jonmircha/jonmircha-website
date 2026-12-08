@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stripe pago seguro del Taller de Desarrollo Web Minimalista edición 2025</title>
+  <style>
+     body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #2b3a42;
+    }
+
+    #checkout {
+      width: 100vw;
+    }
+  </style>
+  <script src="https://js.stripe.com/v3/"></script>
+  <script defer>
+    // This is your test secret API key.
+    /* const stripe = Stripe(
+      "pk_test_51OFWkrJjUCWiXjJ46gOrhjcQfQuc129Fh1dEaaI1vFd6YXaOU2nByAxvsXuY8aJzM8wUZHhjxzhi10UGtnN6hQkD00CQ6TzMtf"
+    ); */
+    const stripe = Stripe(
+      "pk_live_51OFWkrJjUCWiXjJ4RwwWFxNcdnWI4AThseXAJcyXymGsjSK4d0J0LO1jOl3SB6pH7bEAoHh1RGKL9yhWb3ZbUKAK00J4fsUj2G"
+    );
+
+    // Create a Checkout Session
+    async function initialize() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const currency = urlParams.get("moneda");
+
+      const fetchClientSecret = async () => {
+        const response = await fetch("/checkout.php", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ currency }),
+        });
+        const { clientSecret, currencys, price, data } =
+          await response.json();
+        console.log(currencys);
+        console.log(price);
+        console.log(data);
+        return clientSecret;
+      };
+
+      const checkout = await stripe.initEmbeddedCheckout({
+        fetchClientSecret,
+      });
+
+      // Mount Checkout
+      checkout.mount("#checkout");
+    }
+
+    initialize();
+  </script>
+</head>
+<body>
+  <div id="checkout"></div>
+</body>
+</html>
+

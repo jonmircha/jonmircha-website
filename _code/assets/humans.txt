@@ -1,0 +1,29 @@
+/* 🦊 jonmircha - https://jonmircha.com */
+
+
+
+/* TEAM */
+Design & Develop: Jonathan MirCha
+Contact: hola [at] jonmircha.com
+Twitter: @jonmircha
+Location: CDMX, México
+
+
+
+/* RESOURCES */
+- https://modernfontstacks.com/?stack=geometric-humanist
+- https://utopia.fyi/type/calculator?c=320,17,1.125,1920,20,1.333,6,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l
+- https://www.joshwcomeau.com/css/custom-css-reset/
+-
+-
+-
+-
+
+
+/* INSPIRATION */
+- https://www.joshwcomeau.com/
+- https://www.taniarascia.com/
+- https://alexkondov.com/
+- https://gomakethings.com/
+- https://www.smashingmagazine.com/2018/03/static-site-with-nunjucks/
+-

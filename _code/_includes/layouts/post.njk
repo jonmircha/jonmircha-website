@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include "metatags.njk" %}
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ '/assets/css/grid.css' | url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/highlight.css' | url }}">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | url }}">
+  </head>
+  <body>
+    {% include "header.njk" %}
+    <main>
+      <section class="container-{{ "post" if menu else "sm" }}">
+        <aside class="text-sm-center">
+          <h1 class="mb-sm-0 display-1 font-logo-black">{{ title }}</h1>
+          <small class="d-sm-block">
+            <span>Última actualización:</span>
+            <i>
+              <time datetime="{{ date }}">
+                {{date | spanishDate }}
+              </time>
+            </i>
+          </small>
+          <img class="mx-sm-auto thumbnail" src="{{'/img/category/' + tags[0] + '.svg' | url }}" alt="{{ 'Categoría: ' + tags[0] }}" title="{{ 'Categoría: ' + tags[0] }}" loading="lazy">
+        </aside>
+        <hr>
+        <article class="post-content">
+          {{ content | safe }}
+          {% include "social-media.njk" %}
+          {% include "garden.njk" %}
+        </article>
+      </section>
+      {% include "support.njk" %}
+    </main>
+    <!-- Scripts -->
+    <script type="module" src="{{ '/assets/main.js' | url }}"></script>
+  </body>
+</html>

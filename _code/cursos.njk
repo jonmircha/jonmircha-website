@@ -1,0 +1,107 @@
+---
+layout: layouts/page.njk
+title: Cursos
+description: Tengo varios años generando contenido digital sobre el maravilloso mundo de la web. Aquí te comparto mis cursos y tutoriales
+ogImg: null
+url: /cursos
+---
+
+{% import "cards.njk" as cards %} 
+
+<section class="container-post">
+  <article>
+    <h1 id="mis-cursos" class="display-3 font-logo-black">Mis Cursos</h1>
+    <p>
+      Tengo varios años generando contenido digital sobre el maravilloso mundo del diseño y el desarrollo <i>web</i>. Aquí te comparto mi contenido clasificado cómo lo deberías consumir en rutas de aprendizaje de acuerdo al perfil profesional que te menciono.
+    </p>
+    <p>
+      Todos estos perfiles que propongo incluyen como prerequisito la ruta de aprendizaje: "<b>Básicos de la <i>Web</i>"</b>. Así que si eres nuevo, comienza por 🤓👉🏻 <a href="#basicos-web">aquí</a>.
+    </p>
+    <p>
+      Si ya tienes experiencia en este maravilloso mundo de la <i>web</i>, consume los cursos que te sirvan, de acuerdo a tu interés o perfil.
+    </p>
+    <p>Buena suerte 👋🏻😉.</p>
+  </article>
+  <hr>
+  <nav class="post-menu">
+    <h2 id="rutas-aprendizaje">Rutas de Aprendizaje</h2>
+    <ul>
+      <li><a href="#basicos-web">Básicos de la <i>Web</i></a></li>
+      <li><a href="#ux-ui-frontend">Diseño <i>UX / UI</i> - <i>Frontend</i></a></li>
+      <li><a href="#desarrollo-frontend">Desarrollo <i>Frontend</i></a></li>
+      <li><a href="#bases-datos">Bases de Datos</a></li>
+      <li><a href="#backend-js"><i>Backend</i> con <i>JavaScript</i></a></li>
+      <li><a href="#backend-php"><i>Backend</i> con <i>PHP</i></a></li>
+      <li><a href="#proximos-cursos">Próximos Cursos</a></li>
+    </ul>
+    <hr>
+  </nav>
+  <article>
+    <h2 id="basicos-web" class="text-sm-center display-4 font-logo-black title-border">Básicos de la <i>Web</i></h2>
+    <p>
+      No importa el perfil al que te quieras dedicar, estos cursos son esenciales, independientemente del camino que quieras seguir.
+    </p>
+    <p>
+      Si vas empezando en este maravilloso mundo del Diseño y Desarrollo <i>Web</i>, incia por estos cursos 👇🏻.
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.basics) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  <article>
+    <h2 id="ux-ui-frontend" class="text-sm-center display-4 font-logo-black title-border">Diseño <i>UX / UI</i> - <i>Frontend</i></h2>
+    <p>
+      Si quieres especializarte como Diseñador <i>Frontend</i> o <i>UX / UI</i> es fundamental que domines <i>HTML</i>, <i>CSS</i>, conceptos y herramientas de Diseño <i>UX / UI</i>, maquetación <i>web</i>, <i>responsive design</i>, efectos y animaciones, entre algunas otras cosas. 👇🏻
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.frontendUXUI) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  <article>
+    <h2 id="desarrollo-frontend" class="text-sm-center display-4 font-logo-black title-border">Desarrollo <i>Frontend</i></h2>
+    <p>
+      Si quieres especializarte como desarrollador <i>frontend</i> es fundamental que domines <i>JavaScript</i> y algunas de sus librerías y <i>frameworks</i>, en los últimos años <i>React</i> y su ecosistema de herramientas dominan el mercado laboral. 👇🏻
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.frontendDev) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  <article>
+    <h2 id="bases-datos" class="text-sm-center display-4 font-logo-black title-border">Bases de Datos</h2>
+    <p>
+      Las bases de datos son la columna vertebral de todo sistema o aplicación, no importa si es <i>web</i>, móvil o de escritorio. Los datos de todo proyecto se almacena en estos bancos de información. No importa si eres <i>frontend</i> o <i>backend</i>, es fundamental que aprendas a manejar, entender y conceptualizar bases de datos. 👇🏻
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.database) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  <article>
+    <h2 id="backend-js" class="text-sm-center display-4 font-logo-black title-border"><i>Backend</i> con <i>JavaScript</i></h2>
+    <p>
+      Si ya dominas <i>JavaScript</i> en el <i>frontend</i>, entonces ahora usa tus conocimientos en este lenguaje para dominarlo en el <i>backend</i> y así convertirte en un Desarrollador <i>Fullstack</i> con <i>Node.js</i> el entorno de programación del lado del servidor más popular de <i>JavaScript</i>. 👇🏻
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.backendJS) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  <article>
+    <h2 id="backend-php" class="text-sm-center display-4 font-logo-black title-border"><i>Backend</i> con <i>PHP</i></h2>
+    <p>
+      Si quieres dedicarte al desarrollo <i>backend</i> con <i>PHP</i>, el lenguaje más instalado en el mundo en los entornos de servidor, aquí te dejo mis contenidos que te servirán para que aprendas las bases de esta tecnología. 👇🏻
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.php) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  <article>
+    <h2 id="proximos-cursos" class="text-sm-center display-4 font-logo-black title-border">Próximos Cursos</h2>
+    <p>
+      Estos son algunos cursos en los que estoy trabajando y pronto saldrán en mi canal de <i>YouTube</i>. 👇🏻
+    </p>
+  </article>
+  {{ cards.courseCarousel(site.courses.next) }}
+  <a class="d-sm-block my-sm-3 text-sm-right" href="#mis-cursos">🔼 Regresar</a>
+  <hr>
+  {% include "social-media.njk" %}
+  {% include "garden.njk" %}
+</section>

@@ -1,0 +1,42 @@
+---
+layout: layouts/page.njk
+title: Certificación en Diseño UX/UI
+description: Certificación en Diseño UX/UI con jonmircha
+ogImg: null
+url: /certificacion-ux-ui
+---
+
+<section id="success" class="container-sm min-vh-md-100 d-sm-flex justify-content-sm-center align-items-sm-start">
+  <div>
+    <h2 class="text-sm-center display-5 title-border font-logo-black">Certifícate en Diseño <i>UX/UI</i></h2>
+    <p>
+      Sigue los siguiente pasos:
+    </p>
+    <ol>
+      <li>Mira y estudia el curso de <b><a href="https://www.youtube.com/playlist?list=PLvq-jIkSeTUYzH3wNAN3wz_kM69CZWcuP" target="_blank">Diseño <i>UX/UI</i> de <i>jonmircha</i> en <i>YouTube</i></a></b> , recuerda que es contenido gratuito.<br><b>Más de 20hrs</b> de contenido en <b>40 sesiones</b>.</li>
+      <li>Realiza las <b>24 actividades</b> que propone jonmircha a lo largo del curso.</li>
+      <li>
+        Cuando <b>termines tus 24 actividades</b>. Realiza el pago de <b>$19USD</b> para certificarte:
+        <ol>
+          <li>Puedes pagar por <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JQGET9XDDY536" target="_blank">Paypal</a>.</li>
+          <li>Puedes pagar por <a href="https://buy.stripe.com/aFa14of5B9D0g4j43FcEw0a" target="_blank">Stripe</a>.</li>
+        </ol>
+      </li>
+      <li>Envía <span id="email">por correo</span> tu <b>comprobante de pago</b> y tu presentación con las <b>24 actividades</b> del curso.</li>
+      <li><b>Dos semanas</b> después de enviar tus actividades, jonmircha te mandará retroalimentación y en caso de haber cumplido satisfactoriamente con las actividades, se emitirá tu certificado. Si alguna actividad tiene áreas de mejora, se te dará oportunidad de corregirla para que puedas lograr la certificación 🎓🤓📜.</li>
+    </ol>
+    <h3 class="text-sm-center font-logo-black">🥳🤗 Muchas gracias por tu confianza 🤗🥳</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/we6Gzv-agCs?si=GH8LhwPxdQME9txh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br><br>
+  </div>
+</section>
+<script>
+  const queryString = window.location.search;
+  const urlParams = new URLSearchParams(queryString);
+  const pagado = urlParams.get("pagado");
+  let = $email = document.getElementById("email");
+
+  if(pagado === "1") {
+    $email.innerHTML = "al correo <b><a href='mailto:hola@jonmircha.com' target='_blank'>hola@jonmircha.com</a></b>,"
+  }
+</script>

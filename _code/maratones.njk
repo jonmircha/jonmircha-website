@@ -1,0 +1,36 @@
+---
+layout: layouts/post.njk
+title: Maratones
+description: 🏃🏻‍ Corre Jon Corre 🏃🏻. En esta nota voy guardando las estadísticas de mis maratones.
+ogImg: /img/blog/maratones.jpg
+url: /maratones
+date: "2021-11-28"
+tags: ["fitness", "thoughts", "maratones"]
+menu: false
+---
+
+{% import "cards.njk" as cards %}
+
+<p class="mt-sm-5 text-sm-center">
+  En esta nota voy guardando las estadísticas de mis maratones.
+</p>
+
+<div class="table-responsive">
+  <table>
+    <thead>
+      <tr>
+        <th class="text-sm-center">#️⃣</th>
+        <th class="text-sm-center">🏃🏻</th>
+        <th class="text-sm-center">⏲️</th>
+        <th class="text-sm-center">📅</th>
+        <th class="text-sm-center">🌊</th>
+        <th class="text-sm-center">📊</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ cards.rowMarathon(site.marathons) }}
+    </tbody>
+  </table>
+</div>
+
+<img src="img/blog/maratones.jpg" alt="Las medallas 🏅 de mis Maratones">

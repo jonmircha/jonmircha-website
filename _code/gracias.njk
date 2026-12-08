@@ -1,0 +1,49 @@
+---
+layout: layouts/page.njk
+title: Gracias por tu compra
+description: Gracias por tu compra
+ogImg: null
+url: /gracias
+---
+<script defer>
+  async function initialize() {
+    const queryString = window.location.search;
+    const urlParams = new URLSearchParams(queryString);
+    const sessionId = urlParams.get("id");
+    const workshop = urlParams.get("ws");
+    const response = await fetch("/gracias.php", {
+      headers: {
+        Accept: "application/json",
+        "Content-Type": "application/json",
+      },
+      method: "POST",
+      body: JSON.stringify({ session_id: sessionId, workshop: workshop }),
+    });
+    const session = await response.json();
+    console.log(session);
+
+    if (session.status == "open") {
+      //window.replace("http://jonmircha.com/checkout");
+      history.back();
+    } else if (session.status == "complete") {
+      document.getElementById("customer-email").textContent =
+        session.customer_email;
+    }
+  }
+  initialize();
+</script>
+<section id="success" class="container-md min-vh-md-100 d-sm-flex justify-content-sm-center align-items-sm-start text-sm-center">
+  <div>
+    <h2>🥳🤗 Muchas gracias por tu compra 🤗🥳</h2>
+    <p>
+      Te he enviado un correo con la confirmación del pago y <br> las instrucciones para el acceso al taller a la dirección "<b id="customer-email"></b>"
+    </p>
+    <p>
+      Si no encuentras el correo en tu bandeja de entrada, <br> revisa tu carpeta de <b>SPAM</b>, seguro que ahí lo encuentras 📪😅
+    </p>
+    <p>
+      Cualquier duda que tengas puedes escribirme al correo <a href="mailto:hola@jonmircha.com">hola@jonmircha.com</a>
+    </p>
+    <h3>Nos vemos en el taller 👋🏻🤓🦊</h3>
+  </div>
+</section>

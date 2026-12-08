@@ -1,0 +1,19 @@
+---
+layout: layouts/page.njk
+title: 404 Not Found
+description: "Error 404: No Encontrado. Lamentablemente, esta página no existe"
+ogImg: /img/404.png
+url: /404
+---
+
+<section class="d-sm-flex justify-content-sm-center align-items-sm-center min-vh-sm-100 zoom-out-fade-in delay-4">
+  <article class="container-sm text-sm-center e-404">
+    <p class="display-5">Lamentablemente, esta página no existe.</p>
+    <a href="{{'/' | url}}">
+      <img class="pulse" src="img/404.png" alt="Error 404" loading="lazy">
+    </a>
+    <p class="display-3"><b>¯\_(ツ)_/¯</b></p>
+    <img class="kenai-404 zoom-out-fade-in delay-10" src="img/kEnAi.png" alt="kEnAi">
+    {% include "garden.njk" %}
+  </article>
+</section>

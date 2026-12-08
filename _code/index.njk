@@ -1,0 +1,43 @@
+---
+layout: layouts/page.njk
+title: jonmircha 🦊
+description: Hola soy tu amigo y docente digital... Jonathan MirCha
+ogImg: /img/jonmircha.jpg
+url: /
+---
+
+<section class="container-sm">
+  <h1 class="text-sm-center title-border display-6">
+    <span class="d-sm-block">Hola, soy tu amigo y docente digital...</span>
+    <span class="d-sm-block font-logo-black text-primary text-gradient-primary">Jonathan MirCha</span>
+  </h1>
+  <div class="row">
+    <article class="col-sm-12 text-sm-center col-lg-3">
+      <img class="mx-sm-auto avatar" src="{{'/img/jonmircha.jpg' | url}}" alt="jonmircha">
+      <h2 class="h4 my-sm-0 mt-lg-4"><em>UX & Software Engineer</em></h2>
+      <h3 class="h6 mt-sm-0"><em>Profesor & Edutuber</em></h3>
+    </article>
+    <article class="col-sm-12 col-lg-9 order-lg-first">
+      <p>
+        <strong>Enseño a la gente a programar</strong>. Creo firmemente en formas más sencillas y resistentes de crear cosas para la <i>web</i>.
+      </p>
+      <p>
+        <strong>¡Al carajo los <i>frameworks</i> modernos!</strong> Me gusta hacer código minimalista que funcione por años y no colapse al actualizar tus dependencias.
+      </p>
+      <p>
+        Creo <a href="{{'/cursos' | url}}"><b>cursos gratuitos</b></a> en <a href="https://youtube.com/jonmircha" target="_blank"><b><i>YouTube</i></b></a>, soy <a href="{{'/hola#proyectos' | url}}"><b>Desarrollador Independiente</b></a> y <a href="{{'/hola#docencia' | url}}"><b>Profesor Universitario</b></a>.
+      </p>
+      <p>
+        Me gustan los perros 🦊🐶, el <i>Anime / Manga</i> 🇯🇵, y hacer ejercicio 🏋🏻🚴🏻.
+        <br class="d-sm-none d-lg-block">
+        Me casé con una Bruja 🧝🏻‍♀️.
+      </p>
+    </article>
+  </div>
+  <hr>
+  {% include "social-media.njk" %}
+  {% include "garden.njk" %}
+  <aside class="my-sm-5 mx-sm-auto w-lg-80">
+    <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/F55LNTW3GE0?si=T5Lsh9UvfJQ6Copq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </aside>  
+</section>

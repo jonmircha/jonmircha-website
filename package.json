@@ -1,15 +1,21 @@
 {
   "name": "jonmircha",
-  "version": "9.0.0",
-  "description": "Hola, soy tu amigo y docente digital... Jonathan MirCha",
-  "main": "index.html",
+  "version": "10.0.0",
+  "description": "🦊 Hola, soy tu amigo y docente digital... Jonathan MirCha",
+  "main": ".eleventy.js",
   "scripts": {
-    "start": "sergey",
-    "dev": "sergey --watch"
+    "install": "npm install @11ty/eleventy --save-dev",
+    "start": "npx @11ty/eleventy --serve --port=7777 ",
+    "deploy": "npx @11ty/eleventy --pathprefix=/",
+    "deploy-sub": "npx @11ty/eleventy --pathprefix=/subdirectory/",
+    "clean": "rm -rf _site"
   },
+  "keywords": [],
   "author": "Jonathan MirCha <jonmircha@gmail.com>",
   "license": "MIT",
-  "dependencies": {
-    "sergey": "^0.0.13"
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
+    "markdown-it-anchor": "^8.6.7"
   }
 }

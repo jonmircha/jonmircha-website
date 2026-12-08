@@ -1,0 +1,146 @@
+---
+layout: layouts/page.njk
+title: Hola 👋🏻
+description: Hola, en esta sección te cuento un poco de mí, lo que hago y mis medios de contacto, en caso de que quieras que colaboremos juntos.
+ogImg: /img/jonmircha-hola.jpg
+url: /hola
+---
+
+{% import "cards.njk" as cards %}
+
+<section class="container-sm hello">
+  <article>
+    <h1 class="d-sm-flex justify-content-sm-end align-items-sm-center display-3 font-logo-black">
+      <span>{{ title }}</span>
+      <img class="thumbnail" src="img/jonmircha.jpg" alt="jonmircha">
+    </h1>
+    <p>
+      Soy tu amigo y docente digital... <span class="just-print-inline">Jonathan MirCha</span><span class="font-logo-black text-primary text-gradient-primary no-print">Jonathan MirCha</span>.
+    </p>
+    <p>
+      <em>UX & Software Engineer</em>. <em>Profesor & Edutuber</em> ubicado en México.
+    </p>
+    <p>
+      <b>Como profesor</b> tengo amplia experiencia en las áreas de diseño, ingeniería y comunicación impartiendo cátedra en temas de diseño <i>UX / UI</i>, programación y desarrollo <i>web</i>, redes sociales y creación de contenido digital en Universidades, Posgrados, sector privado y plataformas de educación en línea.
+    </p>
+    <p>
+      <b>Como Desarrollador <i>Web</i></b> he trabajado para empresas como <i>MVS</i>
+      , <i>Voit</i>,<i>Condé Nast</i>, <i>Aeroméxico</i>, <i>SIEMENS</i>, <i>Costco</i>, <i>Herman Miller</i>, etc.
+    </p>
+    <p>
+      <b>Creo contenido de valor</b>. Elaboro material digital para mi audiencia en <i>Youtube</i>: videos, cursos,
+      tutoriales, códigos, artículos, <i>vlogs</i>, etc.
+    </p>
+  </article>
+  <hr class="my-sm-5">
+  <article>
+    <h2 class="text-sm-right display-4 font-logo-black">Yo soy</h2>
+    <aside class="row justify-content-md-center align-items-md-center i-am">
+      <article class="col-12 col-md-6 order-md-1 col-lg-5">
+        <ul>
+          <li>Jonathan Ulises Miranda Charles</li>
+          <li><i>a.k.a.</i> Jonathan MirCha</li>
+          <li><i>a.k.a.</i> jonmircha</li>
+          <li>Nací en México. Mayo 23, 1984</li>
+          <li>Vivo en CDMX, Del Valle</li>
+          <li>Voy a ser papá 😱🥰🥳👶🏻 en Noviembre 2024</li>
+          <li class="just-print">hola@jonmircha.com</li>
+          <li class="just-print">521-5518388261</li>
+          <li class="just-print"><a href="https://jonmircha.com">jonmircha.com</a></li>
+          <li class="no-print"><a href="{{ '/cv-jonmircha.pdf' | url }}" download>CV</a></li>
+        </ul>
+      </article>
+      <article class="col-12 col-md-6 col-lg-5">
+        <img class="border-radius-1" src="img/jonmircha-hola.jpg" alt="jonmircha">
+      </article>
+    </aside>
+    <h3 class="display-5">Acerca</h3>
+    <aside>
+      <p>
+        Desde 2004 tengo experiencia en el área de la educación y el desarrollo <i>web</i>.
+      </p>
+      <p>
+        Imparto clases, cursos, capacitaciones y conferencias para personas, empresas, instituciones educativas, comunidades y plataformas en <i>Internet</i>.
+      </p>
+      <p>
+        Colaboro en proyectos como Desarrollador <i>Web Freelance</i>. Estoy más orientado al <i>Frontend</i>, pero
+        también hago <i>Backend</i>.
+      </p>
+      <p>
+        Disfruto llevar a cabo la maquetación e interactividad de interfaces, así como la optimización de carga en sitios y aplicaciones <i>web</i>.
+      </p>
+      <p>
+        Desde 2012, creo contenido de valor en mi canal de <a href="https://youtube.com/jonmircha" target="_blank"><b><i>YouTube</i></b></a>, elaborando cursos y tutoriales sobre el maravilloso mundo del diseño y desarrollo <i>web</i>.
+      </p>
+    </aside>
+    <h3 class="display-5">Educación</h3>
+    <ol reversed>
+      <li>Eterno Autodidacta.</li>
+      <li>
+        Maestría en Comunicación con Medios Virtuales (2017) en
+        <a href="https://iconos.edu.mx">ICONOS</a>
+        <small>(Cédula 11009760)</small>.
+      </li>
+      <li>
+        Ingeniería en Sistemas (2008) en
+        <a href="https://uvm.mx/">UVM</a>
+        <small>(Cédula 5659365)</small>.
+      </li>
+    </ol>
+  </article>
+  <hr class="my-sm-5">
+  <article class="no-print">
+    <h2 class="text-sm-right display-4 font-logo-black">¿Qué hago?</h2>
+    <div class="text-sm-center">
+      <p>
+        Me encanta la colaboración mutua entre <b>profesional</b> y
+        <b>cliente</b>.
+      </p>
+      <p>
+        Prefiero la frase:<strong class="h3"
+          ><em>"Trabajo contigo"</em></strong
+        >.
+      </p>
+      <p>
+        En vez de: <b><i>Trabajo para ti</i></b
+        >.
+      </p>
+    </div>
+    <h3 class="display-5">Te ofrezco</h3>
+    <ol>
+      <li>
+        Consultoría y <a href="{{'/mentoria' | url}}">mentoría</a> en Diseño
+        <i>UX / UI</i> y Desarrollo <i>Web</i>.
+      </li>
+      <li>Diseño <i>UX / UI</i> y Desarrollo de sitios y aplicaciones <i>web</i>.</li>
+      <li>Cátedra a nivel Universitario y Posgrados.</li>
+      <li>Conferencias, charlas y talleres.</li>
+      <li>Colaboraciones pagadas en mi canal de <a href="https://youtube.com/jonmircha" target="_blank"><b><i>YouTube</i></b></a>.</li>
+    </ol>
+    <p>Si te intersan mis servicios escríbeme a:</p>
+    <p class="text-sm-right h4 print-left">
+      📨
+      <a href="mailto:hola@jonmircha.com" target="_blank" rel="noopener"
+        >hola@jonmircha.com</a
+      >
+    </p>
+  </article>
+  <hr class="my-sm-5">
+  <article>
+    <h2 class="text-sm-right display-4 font-logo-black page-break">¿Qué he hecho?</h2>
+    <h3 id="colaboraciones" class="display-5">Colaboraciones</h3>
+    <aside id="colabs" class="container-sm">
+      {{ cards.listItem(site.colabs) }}
+    </aside>
+    <h3 id="proyectos" class="display-5 page-break">Proyectos</h3>
+    <aside id="projects" class="container-sm">
+      {{ cards.listItem(site.projects) }}
+    </aside>
+    <h3 id="docencia" class="display-5">Docencia</h3>
+    <aside id="schools" class="container-sm">
+      {{ cards.listItem(site.schools) }}
+    </aside>
+  </article>
+  {% include "social-media.njk" %}
+  {% include "garden.njk" %}
+</section>

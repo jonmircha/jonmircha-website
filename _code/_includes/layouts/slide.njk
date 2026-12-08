@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include "metatags.njk" %}
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ '/assets/css/slide.css' | url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/prism.css' | url }}">
+  </head>
+  <body>
+    <main class="slides">
+      {{ content | safe }}
+    </main>
+    <!-- Scripts -->
+    <script src="{{ '/assets/js/prism.js' | url }}"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+---
+layout: layouts/page.njk
+title: Blog
+description: Aquí te comparto mis notas sobre temas de desarrollo web. Artículos, tutoriales, teoría, fragmentos de código, presentaciones y uno que otro pensamiento.
+ogImg: null
+url: /blog
+---
+
+{% import "cards.njk" as cards %} 
+
+<section class="container-sm">  
+  <h1 id="mis-cursos" class="display-3 font-logo-black">{{ title }}</h1>
+  <p>
+    Aquí te comparto mis notas sobre temas de desarrollo <i>web</i>: artículos, tutoriales, teoría, fragmentos de código, presentaciones y uno que otro pensamiento.
+  </p>
+  <h2 class="text-sm-center display-5 title-border font-logo-black">Artículos</h2>
+  <nav>
+    {% for post in collections.blog | reverse %}
+      {{ cards.blogPost(post) }}
+    {% endfor %}
+  </nav>
+  <h2 class="text-sm-center display-5 title-border font-logo-black">Presentaciones</h2>
+  <nav>
+    {% for post in collections.slides | reverse %}
+      {{ cards.blogPost(post) }}
+    {% endfor %}
+  </nav>
+  <h2 class="text-sm-center display-5 title-border font-logo-black">Pensamientos</h2>
+  <nav>
+    {% for post in collections.thoughts | reverse %}
+      {{ cards.blogPost(post) }}
+    {% endfor %}
+  </nav>
+  <h2 class="text-sm-center display-5 title-border font-logo-black">Vlogs</h2>
+  <nav>
+    {% for post in site.vlogs %}
+      {{ cards.vlogPost(post) }}
+    {% endfor %}
+  </nav>
+  {% include "social-media.njk" %}
+  {% include "garden.njk" %}
+</section>

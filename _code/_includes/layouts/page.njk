@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include "metatags.njk" %}
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ '/assets/css/grid.css' | url }}">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | url }}">
+  </head>
+  <body>
+    {% include "header.njk" %}
+    <main>
+      {{ content | safe }}
+      {% include "support.njk" %}
+    </main>
+    <!-- Scripts -->
+    <script type="module" src="{{ '/assets/main.js' | url }}"></script>
+  </body>
+</html>
