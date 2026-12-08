@@ -1,27 +1,45 @@
 **Hola, soy tu amigo y docente digital...**
 
-<div align="right">
+# Historial de jonmircha.com
 
-# Jonathan MirCha
+Aquí guardo todas las versiones de mi sitio web, desde la primera, de 2015. Cada una tiene su tag, y `main` trae siempre la última que retiré.
 
-</div>
+La versión vigente, la v11, está en línea en [jonmircha.com](https://jonmircha.com). La hice con kEnAi MSG, mi generador de sitios, y kEnAi DS, mi sistema de diseño.
 
-<img width="400" height="auto" align="right" src="https://jonmircha.com/img/apoyo.jpg">
+## Versiones
 
-Profesor, programador web y creador de contenidos ubicado en México.
+| Versión | Con qué la construí |
+| --- | --- |
+| [v1.0.0](https://github.com/jonmircha/jonmircha-website/tree/v1.0.0) | Node.js, Express y Jade |
+| [v2.0.0](https://github.com/jonmircha/jonmircha-website/tree/v2.0.0) | Node.js, Express y Jade, con Atomic Design |
+| [v3.0.0](https://github.com/jonmircha/jonmircha-website/tree/v3.0.0) | Jade, compilado con Gulp |
+| [v4.0.0](https://github.com/jonmircha/jonmircha-website/tree/v4.0.0) | PHP y Sass, con Gulp, Babel y Browserify |
+| [v5.0.0](https://github.com/jonmircha/jonmircha-website/tree/v5.0.0) | PHP, con Gulp y Babel |
+| [v6.0.0](https://github.com/jonmircha/jonmircha-website/tree/v6.0.0) | PHP, sin paso de build |
+| [v7.0.0](https://github.com/jonmircha/jonmircha-website/tree/v7.0.0) | Next.js, como PWA |
+| [v8.0.0](https://github.com/jonmircha/jonmircha-website/tree/v8.0.0) | HTML con Sergey |
+| [v9.0.0](https://github.com/jonmircha/jonmircha-website/tree/v9.0.0) | HTML con Sergey |
+| [v10.0.0](https://github.com/jonmircha/jonmircha-website/tree/v10.0.0) | Eleventy, con PHP para los cobros con Stripe y PayPal |
 
-**Como profesor** tengo amplia experiencia en universidades, posgrados, sector privado y educación en línea.
+## Cómo ver una versión
 
-**Como programador _web_** he trabajado para empresas como _MVS_, _Voit_, _Condé Nast_, _Aeroméxico_, _SIEMENS_, _Costco_, _Herman Miller_, etc.
+```bash
+git clone https://github.com/jonmircha/jonmircha-website.git
+cd jonmircha-website
+git switch --detach v9.0.0
+```
 
-**Como creador de contenidos** elaboro material digital de valor para mi audiencia: videos, cursos, tutoriales, artículos, notas, podcast, vlogs, reflexiones, etc.
+Cada versión se levanta con las herramientas de su época: los comandos están en su `package.json`.
 
-Para más información visita mi sitio <a href="https://jonmircha.com" target="_blank" rel="noopener">jonmircha.com</a>.
+La v10 no trae sus credenciales: falta `_api/secrets.php`, y las dependencias de PHP se instalan en `_api/` con `composer install`.
 
-Tengo un canal en <a href="https://www.youtube.com/jonmircha?sub_confirmation=1" target="_blank" rel="noopener"> _**YouTube**_</a> donde enseño sobre el maravilloso mundo de la _web_.
+## Sobre mí
 
-Si te gusta mi contenido puedes invitarme un taco 🌮 por <a href="https://jonmircha.com/taco" target="_blank" rel="noopener"> _**Paypal**_</a>.
+Soy Ingeniero de Diseño, docente y creador de contenido en México. Llevo más de 20 años desarrollando web, he colaborado con más de 15 empresas —SIEMENS, Costco, Aeroméxico, Herman Miller, Condé Nast, MVS y Voit, entre otras— y he dado clases en más de 10 instituciones educativas. Desde 2011 enseño diseño y desarrollo web en YouTube.
 
-<a href="https://www.youtube.com/jonmircha?sub_confirmation=1" target="_blank" rel="noopener">
-  <img align="center" src="https://jonmircha.com/img/youtube-banner.jpg">
-</a>
+## Mis redes
+
+- 🦊 Visita mi web https://jonmircha.com
+- 🔔 Suscríbete al canal https://youtube.com/@jonmircha
+- 📬 Suscríbete a mi newsletter https://jonmircha.com/newsletter
+- 🌮 ¿Me invitas un taco? https://jonmircha.com/taco
